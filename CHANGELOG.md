@@ -34,7 +34,7 @@
 
 ## 26C30 dev
 
-**From this version on, only the Machinedrum MKII with +Drive is supported.** It has never been tested on other models, and features may not work on them.
+**From this version on, only the Machinedrum MKII with +Drive is supported.** I do not have access to a MKI model, so I can't promise features will work on it.
 
 ### Changelog
 
