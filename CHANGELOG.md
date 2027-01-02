@@ -267,7 +267,7 @@ Credit to [MDX](https://github.com/jmamma/MDX) (~X.14) for the following feature
 
 - Added note-name display for pitch related params while TONAL is active, including quarter-sharp and three-quarter-sharp symbols
 - Added relative interval display for PTC2 / PTC3 / PTC4 on relevant machines: includes `Q` for quarter tones, and `OFF`
-- Moved GND-NS DEC from parameter slot 1 to parameter slot 2 (encoder B) to match convention of other machines
+- Moved GND-NS DEC from parameter slot 1 to parameter slot 2 (encoder B) to match convention of other machines ([#4](https://github.com/emuyia/ems-machinedrum-firmware/discussions/4))
   - Existing values, parameter locks, LFO destinations and explicit CTR-8P destinations are migrated automatically on startup or snapshot load
   - Stock-format SysEx retains the original parameter layout, with automatic conversion during send and receive
 - Rearranged EDIT KIT panel to accommodate TONAL, shortened the machine summary, and adjusted navigation and the TRIG / MUTE group display to fit the revised layout
