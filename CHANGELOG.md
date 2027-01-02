@@ -1,3 +1,37 @@
+## 26C31 dev
+
+### Changelog
+
+#### CUSTOM MACHINES
+
+- Fixed PARAM PAGE + COPY / PASTE / CLEAR on the SYNTHESIS page of a custom machine, which copied the pattern (or the page, with record on) instead of the parameters. PARAM PAGE + YES now also works there
+- Fixed the bar beside LEV not being drawn on tracks with a custom machine
+- Custom machines are now always started with the DSP's address registers in the state that MDS describes
+
+#### MODULATION
+
+- Removed the left over FUNC + YES + SPEED shortcut for MULT
+
+#### KIT / PARAMETER EDITING
+
+- Fixed a stock bug where CTR-8P loses its destinations when a track, a machine or an LFO is copied and pasted, or an LFO is cleared ([#1](https://github.com/emuyia/ems-machinedrum-firmware/issues/1))
+- PARAM PAGE + YES now keeps to tracks and parameters that exist on a CTR-8P
+- PARAM PAGE + CLEAR now returns MIDI, CTR-AL and CTR-8P machines to their default values
+
+#### SONG MODE
+
+- The Machinedrum's SONG mode can now also lead another Machinedrum in PATTERN mode, sending each row's pattern and offset. Set up the leading Machinedrum as for a Monomachine. On the other one, turn on TEMPO IN and CTRL IN, and turn off PRG CHANGE IN
+- Fixed a Monomachine starting each new row one step early when it follows the Machinedrum's SONG mode
+- Fixed one MIDI clock too many being sent when another row is chosen while a song plays with TEMPO OUT and CTRL OUT on, and the Machinedrum's MIDI notes getting lost after it
+
+#### MIDI / GLOBAL
+
+- Fixed notes of MIDI machines occasionally staying on after STOP
+
+#### SYSTEM / DISPLAY
+
+- Fixed the screenshot SysEx request
+
 ## 26C30 dev
 
 **From this version on, only the Machinedrum MKII with +Drive is supported.** It has never been tested on other models, and features may not work on them.
